@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#183c32">
+    <meta name="description" content="Find your slower side at Casa Serena: a small collection of soulful stays tucked between the Portuguese hills and the sea.">
+    <title>Casa Serena — Come back to yourself</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="preload" as="image" href="assets/retreat-hero.jpg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Casa Serena home">
+        <span class="wordmark-icon" aria-hidden="true">
+          <svg viewBox="0 0 38 38" fill="none">
+            <path d="M5 26.5 19 9l14 17.5M11 26.5 19 17l8 9.5M8 31h22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="wordmark-type"><span>CASA</span><span>SERENA</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+        <span></span><span></span>
+      </button>
+
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+        <a href="#house">Our story</a>
+        <a href="#stays">The stays</a>
+        <a href="#experiences">Slow days</a>
+        <button class="button button--nav" type="button" data-booking-open>Find your stay <span aria-hidden="true">↗</span></button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <img class="hero-image" src="assets/retreat-hero.jpg" alt="Sunlit Mediterranean villa nestled among trees above the coast" fetchpriority="high">
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow eyebrow--light"><span class="eyebrow-dot"></span> A HIDEAWAY IN THE ALGARVE, PORTUGAL</p>
+          <h1 id="hero-title">A little closer<br>to the <em>good things.</em></h1>
+          <p class="hero-description">A quiet collection of homes for sun-soaked mornings, long-table dinners, and nothing in particular.</p>
+          <div class="hero-actions">
+            <a class="button button--light" href="#stays">Discover your stay <span aria-hidden="true">↗</span></a>
+            <a class="text-link text-link--light" href="#house">A little about us <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="hero-note">
+          <span class="hero-note-icon" aria-hidden="true">✳</span>
+          <p>Made for unhurried days.<br><span>Just outside Tavira, Portugal.</span></p>
+        </div>
+        <a class="hero-scroll" href="#welcome"><span></span> SCROLL TO SLOW DOWN</a>
+      </section>
+
+      <section class="welcome section-pad" id="welcome" aria-labelledby="welcome-title">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> TAKE YOUR TIME</p>
+        <h2 class="display-heading" id="welcome-title">Somewhere between the sea<br>and <em>yourself.</em></h2>
+        <p class="welcome-copy">Tucked into the soft edges of southern Portugal, Casa Serena is a place to put the everyday down. Come for a while. Leave a little lighter.</p>
+        <a class="round-link" href="#house" aria-label="Discover our story"><span aria-hidden="true">↓</span></a>
+      </section>
+
+      <section class="story section-pad" id="house" aria-labelledby="story-title">
+        <div class="story-image-wrap reveal">
+          <img src="assets/retreat-detail.jpg" alt="Thoughtfully layered, sunlit interiors in a Mediterranean retreat" loading="lazy">
+          <div class="image-caption"><span class="caption-mark" aria-hidden="true">✳</span><span>Light finds its way in here.</span></div>
+        </div>
+        <div class="story-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> A HOME WITH ROOM TO BREATHE</p>
+          <h2 class="display-heading" id="story-title">Less itinerary.<br><em>More feeling.</em></h2>
+          <p>There’s a certain magic to this corner of the Algarve: salt on the breeze, a table that stays set long after lunch, the kind of quiet that follows you home.</p>
+          <p>We made Casa Serena as an invitation to notice it. A handful of lovingly restored homes, shaped by the land and made for living at your own pace.</p>
+          <a class="underlined-link" href="#experiences">A slower way to stay <span aria-hidden="true">↗</span></a>
+          <div class="story-signoff"><span aria-hidden="true">C.</span><span>Made with care, in the Algarve</span></div>
+        </div>
+      </section>
+
+      <section class="stays section-pad" id="stays" aria-labelledby="stays-title">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot"></span> FIND YOUR PLACE</p>
+            <h2 class="display-heading" id="stays-title">A few ways to<br><em>feel at home.</em></h2>
+          </div>
+          <p class="section-heading-note">Each home has its own rhythm.<br>All of them have room for yours.</p>
+        </div>
+
+        <div class="stay-grid">
+          <article class="stay-card reveal">
+            <a class="stay-image" href="#booking-dialog" data-booking-open aria-label="Enquire about Casa Maré">
+              <img src="assets/stay-coast.jpg" alt="Peaceful coastal hideaway framed by tropical greenery" loading="lazy">
+              <span class="stay-tag">NEAR THE SEA</span>
+              <span class="stay-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="stay-info">
+              <div class="stay-title-row"><h3>Casa Maré</h3><span class="stay-capacity">2–4 guests</span></div>
+              <p>For early swims and coming home sandy.</p>
+              <div class="stay-details"><span><span aria-hidden="true">⌂</span> Sea-view terrace</span><span>From €240 / night</span></div>
+            </div>
+          </article>
+
+          <article class="stay-card reveal">
+            <a class="stay-image" href="#booking-dialog" data-booking-open aria-label="Enquire about Casa do Sol">
+              <img src="assets/stay-terrace.jpg" alt="Quiet contemporary villa with its own sun-drenched garden" loading="lazy">
+              <span class="stay-tag">A LITTLE SECLUDED</span>
+              <span class="stay-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="stay-info">
+              <div class="stay-title-row"><h3>Casa do Sol</h3><span class="stay-capacity">2–6 guests</span></div>
+              <p>A private patch of sunshine, all to yourself.</p>
+              <div class="stay-details"><span><span aria-hidden="true">⌂</span> Garden &amp; plunge pool</span><span>From €320 / night</span></div>
+            </div>
+          </article>
+
+          <article class="stay-card reveal">
+            <a class="stay-image" href="#booking-dialog" data-booking-open aria-label="Enquire about the Hill House">
+              <img src="assets/stay-villa.jpg" alt="Warm, modern hideaway with inviting outdoor living space" loading="lazy">
+              <span class="stay-tag">ROOM FOR EVERYONE</span>
+              <span class="stay-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="stay-info">
+              <div class="stay-title-row"><h3>The Hill House</h3><span class="stay-capacity">4–8 guests</span></div>
+              <p>Slow lunches and stories that last all night.</p>
+              <div class="stay-details"><span><span aria-hidden="true">⌂</span> Long-table living</span><span>From €460 / night</span></div>
+            </div>
+          </article>
+        </div>
+        <p class="stay-footnote">* Our homes are one of a kind. Yours comes with all the little details that make a stay feel like yours.</p>
+      </section>
+
+      <section class="slow-days" id="experiences" aria-labelledby="slow-title">
+        <div class="slow-copy reveal">
+          <p class="eyebrow eyebrow--light"><span class="eyebrow-dot"></span> NOTHING YOU HAVE TO DO</p>
+          <h2 class="display-heading" id="slow-title">The art of a<br><em>slow day.</em></h2>
+          <p class="slow-description">Your day can be as full or as gloriously empty as you like. We’ll take care of the little things. You just be here.</p>
+          <ul class="slow-list">
+            <li><span class="slow-list-number">01</span><span>Breakfast from the village bakery, delivered to your door.</span></li>
+            <li><span class="slow-list-number">02</span><span>One of our favourite quiet coves. The secret is yours to keep.</span></li>
+            <li><span class="slow-list-number">03</span><span>A long dinner under the stars, with room for one more.</span></li>
+          </ul>
+          <a class="text-link text-link--light" href="#journal">A note on the good life <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="slow-image-wrap reveal">
+          <img src="assets/retreat-landscape.jpg" alt="Still blue water and a green shoreline on a clear Algarve afternoon" loading="lazy">
+          <span class="slow-image-label">THE ALGARVE, UNRUSHED</span>
+          <span class="slow-image-sun" aria-hidden="true">✳</span>
+        </div>
+      </section>
+
+      <section class="journal section-pad" id="journal" aria-label="A note about staying">
+        <div class="journal-card reveal">
+          <img src="assets/retreat-hero.jpg" alt="" loading="lazy">
+          <div class="journal-overlay"></div>
+          <div class="journal-copy">
+            <span class="journal-mark" aria-hidden="true">“</span>
+            <blockquote>The best part of getting away is remembering you don’t have to get anywhere.</blockquote>
+            <p>A LITTLE REMINDER FROM CASA SERENA</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="newsletter section-pad" aria-labelledby="newsletter-title">
+        <div class="newsletter-spark" aria-hidden="true">✳</div>
+        <p class="eyebrow"><span class="eyebrow-dot"></span> A LETTER, NOW AND THEN</p>
+        <h2 class="display-heading" id="newsletter-title">A little more <em>slow.</em></h2>
+        <p>Thoughtful notes from the Algarve. The good things, never too often.</p>
+        <form class="newsletter-form">
+          <label class="sr-only" for="newsletter-email">Your email address</label>
+          <input id="newsletter-email" name="email" type="email" placeholder="Your email address" autocomplete="email" required>
+          <button type="submit" aria-label="Sign up for the newsletter"><span>Count me in</span><span aria-hidden="true">↗</span></button>
+        </form>
+        <p class="form-feedback" id="newsletter-feedback" aria-live="polite"></p>
+        <span class="newsletter-note">No noise. Unsubscribe whenever.</span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark wordmark--footer" href="#home" aria-label="Casa Serena, back to top">
+        <span class="wordmark-icon" aria-hidden="true">
+          <svg viewBox="0 0 38 38" fill="none"><path d="M5 26.5 19 9l14 17.5M11 26.5 19 17l8 9.5M8 31h22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="wordmark-type"><span>CASA</span><span>SERENA</span></span>
+      </a>
+      <span class="footer-note">Made with care in the Algarve, Portugal <span aria-hidden="true">✳</span></span>
+      <a class="footer-top" href="#home">BACK TO THE SUN <span aria-hidden="true">↑</span></a>
+      <span class="footer-copyright">© <span id="current-year"></span> CASA SERENA</span>
+    </footer>
+
+    <dialog class="booking-dialog" id="booking-dialog" aria-labelledby="booking-title">
+      <button class="dialog-close" type="button" aria-label="Close reservation enquiry">×</button>
+      <p class="eyebrow"><span class="eyebrow-dot"></span> A LITTLE SOMETHING TO LOOK FORWARD TO</p>
+      <h2 class="display-heading" id="booking-title">Come find your <em>slow.</em></h2>
+      <p class="booking-intro">Tell us a little about the stay you’re dreaming of.</p>
+      <form class="booking-form">
+        <label>Your name<input name="name" type="text" autocomplete="name" placeholder="How should we call you?" required></label>
+        <label>Your email<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+        <div class="booking-fields">
+          <label>First day<input name="arrival" type="date" required></label>
+          <label>Last day<input name="departure" type="date" required></label>
+        </div>
+        <label>Little ones and grown-ups
+          <select name="guests" required>
+            <option value="2">Just the two of us</option>
+            <option value="4">A little group — 3 or 4</option>
+            <option value="6">Bringing everyone — 5 or 6</option>
+            <option value="8">The whole family — 7 or 8</option>
+          </select>
+        </label>
+        <button class="button button--dark booking-submit" type="submit">Send an enquiry <span aria-hidden="true">↗</span></button>
+        <p class="form-feedback booking-feedback" aria-live="polite"></p>
+        <p class="form-note">This is a demo form. No message is sent or personal information stored.</p>
+      </form>
+    </dialog>
+  </body>
+</html>
